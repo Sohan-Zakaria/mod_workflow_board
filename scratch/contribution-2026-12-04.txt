@@ -1,4 +1,0 @@
-Contribution scratch file
-Date: 2026-12-04
-Repo: Sohan-Zakaria/mod_workflow_board
-Purpose: temporary contribution scratch — safe to delete, does not affect the module.
