@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 79/82
+Progress: 80/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -81,6 +81,6 @@ Progress: 79/82
 - [x] Split bootstrap from mount
 - [x] Add local run guide
 - [x] Add changelog entry
-- [ ] Cover empty state copy
+- [x] Cover empty state copy
 - [ ] Verify all tests pass
 - [ ] Retire the sandbox after review
