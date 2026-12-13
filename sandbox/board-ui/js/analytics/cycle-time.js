@@ -6,7 +6,8 @@ import { daysBetween } from '../utils/dates.js';
  */
 export function cycleTimeDays(card) {
   if (!card.startedAt || !card.completedAt) return null;
-  return daysBetween(card.startedAt, card.completedAt);
+  const days = daysBetween(card.startedAt, card.completedAt);
+  return days < 0 ? null : days;
 }
 
 /**
