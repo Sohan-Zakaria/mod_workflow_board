@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 23/82
+Progress: 24/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -25,7 +25,7 @@ Progress: 23/82
 - [x] Add predicate combiner
 - [x] Cover status predicate
 - [x] Cover people predicates
-- [ ] Add accent-insensitive search
+- [x] Add accent-insensitive search
 - [ ] Cover multi-word search
 - [ ] Compose toolbar query
 - [ ] Cover query composition
