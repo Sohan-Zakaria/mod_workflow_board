@@ -1,0 +1,7 @@
+{
+  "name": "board-ui-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Front-end spike for workflow board filtering, rendering and analytics."
+}
