@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 14/82
+Progress: 16/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -16,8 +16,8 @@ Progress: 14/82
 - [x] Add grouping helpers
 - [x] Cover groupBy and sumBy
 - [x] Add HTML escaping helpers
-- [ ] Cover escaping and class names
-- [ ] Normalise id prefixes
+- [x] Cover escaping and class names
+- [x] Normalise id prefixes
 - [ ] Document utility contracts
 - [ ] Add status predicate
 - [ ] Add assignee predicate
