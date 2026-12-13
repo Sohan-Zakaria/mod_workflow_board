@@ -12,3 +12,7 @@ test('createId keeps the requested prefix', () => {
   assert.match(createId('card'), /^card_/);
   assert.match(createId('column'), /^column_/);
 });
+
+test('createId sanitises a messy prefix', () => {
+  assert.match(createId('  Board Card  '), /^board-card_/);
+});

@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 10/82
+Progress: 11/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -12,7 +12,7 @@ Progress: 10/82
 - [x] Add id factory
 - [x] Cover id uniqueness
 - [x] Add date bucketing helpers
-- [ ] Cover day key and deltas
+- [x] Cover day key and deltas
 - [ ] Add grouping helpers
 - [ ] Cover groupBy and sumBy
 - [ ] Add HTML escaping helpers
