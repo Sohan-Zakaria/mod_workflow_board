@@ -1,13 +1,13 @@
 # Delivery checklist
 
-Progress: 4/82
+Progress: 6/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
 - [x] Add ignore rules
 - [x] Document feature scope
-- [ ] Add editor config
-- [ ] Create delivery checklist
+- [x] Add editor config
+- [x] Create delivery checklist
 - [ ] Wire node test runner
 - [ ] Add id factory
 - [ ] Cover id uniqueness
