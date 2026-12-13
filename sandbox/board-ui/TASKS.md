@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 16/82
+Progress: 17/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -18,7 +18,7 @@ Progress: 16/82
 - [x] Add HTML escaping helpers
 - [x] Cover escaping and class names
 - [x] Normalise id prefixes
-- [ ] Document utility contracts
+- [x] Document utility contracts
 - [ ] Add status predicate
 - [ ] Add assignee predicate
 - [ ] Add label predicate
