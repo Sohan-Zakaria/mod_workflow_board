@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 52/82
+Progress: 53/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -54,7 +54,7 @@ Progress: 52/82
 - [x] Cover board composition
 - [x] Add toolbar component
 - [x] Cover toolbar controls
-- [ ] Escape card titles
+- [x] Escape card titles
 - [ ] Guard against XSS in cards
 - [ ] Reuse badge in column header
 - [ ] Add design tokens
