@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 44/82
+Progress: 45/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -46,7 +46,7 @@ Progress: 44/82
 - [x] Add element factory
 - [x] Add status badge
 - [x] Add card component
-- [ ] Cover card markup
+- [x] Cover card markup
 - [ ] Add empty state
 - [ ] Add column component
 - [ ] Cover empty column state
