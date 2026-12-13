@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 40/82
+Progress: 41/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -42,7 +42,7 @@ Progress: 40/82
 - [x] Read snapshot before dispatch
 - [x] Persist filter state
 - [x] Cover filter persistence
-- [ ] Document state shape
+- [x] Document state shape
 - [ ] Add element factory
 - [ ] Add status badge
 - [ ] Add card component
