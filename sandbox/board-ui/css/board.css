@@ -1,0 +1,76 @@
+.wb-app {
+  background: var(--wb-bg);
+  color: var(--wb-text);
+  min-height: 100vh;
+  padding: var(--wb-space-4);
+}
+
+.wb-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: var(--wb-space-4);
+  align-items: start;
+}
+
+.wb-column {
+  background: var(--wb-surface);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius);
+  box-shadow: var(--wb-shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.wb-column__header {
+  align-items: center;
+  border-bottom: 1px solid var(--wb-border);
+  display: flex;
+  gap: var(--wb-space-2);
+  padding: var(--wb-space-3);
+}
+
+.wb-column__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--wb-space-2);
+  padding: var(--wb-space-3);
+}
+
+.wb-card {
+  background: var(--wb-surface);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius);
+  padding: var(--wb-space-3);
+}
+
+.wb-card__title {
+  font-size: 0.95rem;
+  margin: 0 0 var(--wb-space-1);
+}
+
+.wb-badge {
+  border-radius: 999px;
+  font-size: 0.7rem;
+  padding: 2px 8px;
+}
+
+.wb-badge--todo {
+  background: #eef2f6;
+  color: #475467;
+}
+
+.wb-badge--in-progress {
+  background: #e0ecff;
+  color: #1d4ed8;
+}
+
+.wb-badge--done {
+  background: #dcfae6;
+  color: #067647;
+}
+
+.wb-empty {
+  color: var(--wb-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
