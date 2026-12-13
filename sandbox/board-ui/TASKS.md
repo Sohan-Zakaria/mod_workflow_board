@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 55/82
+Progress: 57/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -57,8 +57,8 @@ Progress: 55/82
 - [x] Escape card titles
 - [x] Guard against XSS in cards
 - [x] Reuse badge in column header
-- [ ] Add design tokens
-- [ ] Add board layout styles
+- [x] Add design tokens
+- [x] Add board layout styles
 - [ ] Add toolbar styling
 - [ ] Add cycle time calculator
 - [ ] Cover median cycle time
