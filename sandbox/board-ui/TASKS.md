@@ -1,8 +1,8 @@
 # Delivery checklist
 
-Progress: 0/82
+Progress: 1/82
 
-- [ ] Scaffold sandbox workspace
+- [x] Scaffold sandbox workspace
 - [ ] Add package metadata
 - [ ] Add ignore rules
 - [ ] Document feature scope
