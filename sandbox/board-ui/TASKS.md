@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 78/82
+Progress: 79/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -80,7 +80,7 @@ Progress: 78/82
 - [x] Keep column height stable
 - [x] Split bootstrap from mount
 - [x] Add local run guide
-- [ ] Add changelog entry
+- [x] Add changelog entry
 - [ ] Cover empty state copy
 - [ ] Verify all tests pass
 - [ ] Retire the sandbox after review
