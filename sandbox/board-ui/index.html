@@ -16,7 +16,7 @@
       import { resolveShortcut } from './js/app/shortcuts.js';
 
       const state = seedState();
-      const app = bootstrap(document.querySelector('#board'), state);
+      const app = bootstrap(document.querySelector('#board'), () => state);
       document.addEventListener('keydown', (event) => resolveShortcut(event));
       window.__board = { app, state };
     </script>
