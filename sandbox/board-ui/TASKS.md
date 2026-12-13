@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 62/82
+Progress: 63/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -64,7 +64,7 @@ Progress: 62/82
 - [x] Cover median cycle time
 - [x] Add weekly throughput
 - [x] Cover throughput buckets
-- [ ] Add WIP ageing
+- [x] Add WIP ageing
 - [ ] Cover WIP ageing
 - [ ] Add summary aggregator
 - [ ] Cover summary aggregation
