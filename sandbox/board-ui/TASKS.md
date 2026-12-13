@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 31/82
+Progress: 32/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -33,7 +33,7 @@ Progress: 31/82
 - [x] Document filter grammar
 - [x] Add observable store
 - [x] Cover subscribe and unsubscribe
-- [ ] Add action type constants
+- [x] Add action type constants
 - [ ] Add board reducer
 - [ ] Cover card move reducer
 - [ ] Add optimistic transition
