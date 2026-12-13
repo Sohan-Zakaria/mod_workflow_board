@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 80/82
+Progress: 81/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -82,5 +82,5 @@ Progress: 80/82
 - [x] Add local run guide
 - [x] Add changelog entry
 - [x] Cover empty state copy
-- [ ] Verify all tests pass
+- [x] Verify all tests pass
 - [ ] Retire the sandbox after review
