@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 38/82
+Progress: 39/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -40,7 +40,7 @@ Progress: 38/82
 - [x] Roll back failed transitions
 - [x] Cover rollback path
 - [x] Read snapshot before dispatch
-- [ ] Persist filter state
+- [x] Persist filter state
 - [ ] Cover filter persistence
 - [ ] Document state shape
 - [ ] Add element factory
