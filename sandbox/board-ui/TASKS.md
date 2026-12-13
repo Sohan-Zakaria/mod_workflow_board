@@ -1,0 +1,86 @@
+# Delivery checklist
+
+Progress: 0/82
+
+- [ ] Scaffold sandbox workspace
+- [ ] Add package metadata
+- [ ] Add ignore rules
+- [ ] Document feature scope
+- [ ] Add editor config
+- [ ] Create delivery checklist
+- [ ] Wire node test runner
+- [ ] Add id factory
+- [ ] Cover id uniqueness
+- [ ] Add date bucketing helpers
+- [ ] Cover day key and deltas
+- [ ] Add grouping helpers
+- [ ] Cover groupBy and sumBy
+- [ ] Add HTML escaping helpers
+- [ ] Cover escaping and class names
+- [ ] Normalise id prefixes
+- [ ] Document utility contracts
+- [ ] Add status predicate
+- [ ] Add assignee predicate
+- [ ] Add label predicate
+- [ ] Add predicate combiner
+- [ ] Cover status predicate
+- [ ] Cover people predicates
+- [ ] Add accent-insensitive search
+- [ ] Cover multi-word search
+- [ ] Compose toolbar query
+- [ ] Cover query composition
+- [ ] Treat missing labels as empty
+- [ ] Document filter grammar
+- [ ] Add observable store
+- [ ] Cover subscribe and unsubscribe
+- [ ] Add action type constants
+- [ ] Add board reducer
+- [ ] Cover card move reducer
+- [ ] Add optimistic transition
+- [ ] Roll back failed transitions
+- [ ] Cover rollback path
+- [ ] Read snapshot before dispatch
+- [ ] Persist filter state
+- [ ] Cover filter persistence
+- [ ] Document state shape
+- [ ] Add element factory
+- [ ] Add status badge
+- [ ] Add card component
+- [ ] Cover card markup
+- [ ] Add empty state
+- [ ] Add column component
+- [ ] Cover empty column state
+- [ ] Add board composer
+- [ ] Cover board composition
+- [ ] Add toolbar component
+- [ ] Cover toolbar controls
+- [ ] Escape card titles
+- [ ] Guard against XSS in cards
+- [ ] Reuse badge in column header
+- [ ] Add design tokens
+- [ ] Add board layout styles
+- [ ] Add toolbar styling
+- [ ] Add cycle time calculator
+- [ ] Cover median cycle time
+- [ ] Add weekly throughput
+- [ ] Cover throughput buckets
+- [ ] Add WIP ageing
+- [ ] Cover WIP ageing
+- [ ] Add summary aggregator
+- [ ] Cover summary aggregation
+- [ ] Ignore cards without transitions
+- [ ] Memoise summary selector
+- [ ] Cover memo invalidation
+- [ ] Document metric definitions
+- [ ] Add demo seed data
+- [ ] Add keyboard shortcuts
+- [ ] Cover shortcut resolution
+- [ ] Wire board bootstrap
+- [ ] Add demo HTML shell
+- [ ] Keep column height stable
+- [ ] Split bootstrap from mount
+- [ ] Add local run guide
+- [ ] Add changelog entry
+- [ ] Cover empty state copy
+- [ ] Verify all tests pass
+- [ ] Retire the sandbox after review
