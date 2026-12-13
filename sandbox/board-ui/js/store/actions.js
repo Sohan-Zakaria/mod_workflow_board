@@ -10,7 +10,7 @@ export function moveCard(id, toColumn) {
 }
 
 /**
- * Apply a move and restore the snapshot if the sender rejects.
+ * Apply a move immediately and restore the previous snapshot if `send` rejects.
  * @param {object} store
  * @param {string} id
  * @param {string} toColumn
@@ -18,8 +18,8 @@ export function moveCard(id, toColumn) {
  * @returns {Promise<boolean>}
  */
 export async function optimisticTransition(store, id, toColumn, send) {
-  store.dispatch(moveCard(id, toColumn));
   const snapshot = store.getState();
+  store.dispatch(moveCard(id, toColumn));
   try {
     await send({ id, toColumn });
     return true;
