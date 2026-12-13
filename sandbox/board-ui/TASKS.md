@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 48/82
+Progress: 49/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -50,7 +50,7 @@ Progress: 48/82
 - [x] Add empty state
 - [x] Add column component
 - [x] Cover empty column state
-- [ ] Add board composer
+- [x] Add board composer
 - [ ] Cover board composition
 - [ ] Add toolbar component
 - [ ] Cover toolbar controls
