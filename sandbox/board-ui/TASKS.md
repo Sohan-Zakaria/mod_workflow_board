@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 18/82
+Progress: 19/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -20,7 +20,7 @@ Progress: 18/82
 - [x] Normalise id prefixes
 - [x] Document utility contracts
 - [x] Add status predicate
-- [ ] Add assignee predicate
+- [x] Add assignee predicate
 - [ ] Add label predicate
 - [ ] Add predicate combiner
 - [ ] Cover status predicate
