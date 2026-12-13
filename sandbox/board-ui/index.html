@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workflow Board · UI sandbox</title>
+    <link rel="stylesheet" href="./css/tokens.css">
+    <link rel="stylesheet" href="./css/board.css">
+    <link rel="stylesheet" href="./css/toolbar.css">
+  </head>
+  <body>
+    <main id="board" class="wb-app" aria-live="polite"></main>
+    <script type="module">
+      import { bootstrap } from './js/app/main.js';
+      import { seedState } from './js/app/seed.js';
+      import { resolveShortcut } from './js/app/shortcuts.js';
+
+      const state = seedState();
+      const app = bootstrap(document.querySelector('#board'), state);
+      document.addEventListener('keydown', (event) => resolveShortcut(event));
+      window.__board = { app, state };
+    </script>
+  </body>
+</html>
