@@ -18,13 +18,17 @@ export function isAssignee(assignee) {
 
 /**
  * Predicate requiring every requested label to be present.
+ * Cards without labels are treated as having an empty list.
  * @param {string[]} [labels]
  * @returns {(card: object) => boolean}
  */
 export function isLabel(labels = []) {
   const requested = labels.filter(Boolean);
-  return (card) =>
-    requested.length === 0 || requested.every((label) => (card.labels ?? []).includes(label));
+  return (card) => {
+    if (requested.length === 0) return true;
+    const own = Array.isArray(card.labels) ? card.labels : [];
+    return requested.every((label) => own.includes(label));
+  };
 }
 
 /**
