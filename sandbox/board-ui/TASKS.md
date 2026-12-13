@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 19/82
+Progress: 20/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -21,7 +21,7 @@ Progress: 19/82
 - [x] Document utility contracts
 - [x] Add status predicate
 - [x] Add assignee predicate
-- [ ] Add label predicate
+- [x] Add label predicate
 - [ ] Add predicate combiner
 - [ ] Cover status predicate
 - [ ] Cover people predicates
