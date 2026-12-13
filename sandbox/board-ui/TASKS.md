@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 66/82
+Progress: 68/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -68,8 +68,8 @@ Progress: 66/82
 - [x] Cover WIP ageing
 - [x] Add summary aggregator
 - [x] Cover summary aggregation
-- [ ] Ignore cards without transitions
-- [ ] Memoise summary selector
+- [x] Ignore cards without transitions
+- [x] Memoise summary selector
 - [ ] Cover memo invalidation
 - [ ] Document metric definitions
 - [ ] Add demo seed data
