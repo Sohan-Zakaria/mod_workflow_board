@@ -1,4 +1,4 @@
-import { MOVE_CARD } from './types.js';
+import { MOVE_CARD, REPLACE_STATE } from './types.js';
 
 /**
  * Move a card between columns.
@@ -10,7 +10,7 @@ export function moveCard(id, toColumn) {
 }
 
 /**
- * Apply a move and wait for the sender.
+ * Apply a move and restore the snapshot if the sender rejects.
  * @param {object} store
  * @param {string} id
  * @param {string} toColumn
@@ -19,6 +19,12 @@ export function moveCard(id, toColumn) {
  */
 export async function optimisticTransition(store, id, toColumn, send) {
   store.dispatch(moveCard(id, toColumn));
-  await send({ id, toColumn });
-  return true;
+  const snapshot = store.getState();
+  try {
+    await send({ id, toColumn });
+    return true;
+  } catch {
+    store.dispatch({ type: REPLACE_STATE, payload: snapshot });
+    return false;
+  }
 }
