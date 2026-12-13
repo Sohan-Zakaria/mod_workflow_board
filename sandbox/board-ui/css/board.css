@@ -19,6 +19,7 @@
   box-shadow: var(--wb-shadow);
   display: flex;
   flex-direction: column;
+  min-height: 320px;
 }
 
 .wb-column__header {

@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 74/82
+Progress: 75/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -76,7 +76,7 @@ Progress: 74/82
 - [x] Add keyboard shortcuts
 - [x] Cover shortcut resolution
 - [x] Wire board bootstrap
-- [ ] Add demo HTML shell
+- [x] Add demo HTML shell
 - [ ] Keep column height stable
 - [ ] Split bootstrap from mount
 - [ ] Add local run guide
