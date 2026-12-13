@@ -1,6 +1,6 @@
 # Delivery checklist
 
-Progress: 69/82
+Progress: 70/82
 
 - [x] Scaffold sandbox workspace
 - [x] Add package metadata
@@ -71,7 +71,7 @@ Progress: 69/82
 - [x] Ignore cards without transitions
 - [x] Memoise summary selector
 - [x] Cover memo invalidation
-- [ ] Document metric definitions
+- [x] Document metric definitions
 - [ ] Add demo seed data
 - [ ] Add keyboard shortcuts
 - [ ] Cover shortcut resolution
