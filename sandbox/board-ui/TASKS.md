@@ -33,7 +33,7 @@
 - [x] Task 31: implement sandbox piece 31
 - [x] Task 32: implement sandbox piece 32
 - [x] Task 33: implement sandbox piece 33
-- [ ] Task 34: implement sandbox piece 34
+- [x] Task 34: implement sandbox piece 34
 - [ ] Task 35: implement sandbox piece 35
 - [ ] Task 36: implement sandbox piece 36
 - [ ] Task 37: implement sandbox piece 37
