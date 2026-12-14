@@ -76,7 +76,7 @@
 - [x] Task 74: implement sandbox piece 74
 - [x] Task 75: implement sandbox piece 75
 - [x] Task 76: implement sandbox piece 76
-- [ ] Task 77: implement sandbox piece 77
+- [x] Task 77: implement sandbox piece 77
 - [ ] Task 78: implement sandbox piece 78
 - [ ] Task 79: implement sandbox piece 79
 - [ ] Task 80: implement sandbox piece 80
