@@ -48,7 +48,7 @@
 - [x] Task 46: implement sandbox piece 46
 - [x] Task 47: implement sandbox piece 47
 - [x] Task 48: implement sandbox piece 48
-- [ ] Task 49: implement sandbox piece 49
+- [x] Task 49: implement sandbox piece 49
 - [ ] Task 50: implement sandbox piece 50
 - [ ] Task 51: implement sandbox piece 51
 - [ ] Task 52: implement sandbox piece 52
