@@ -13,7 +13,7 @@
 - [x] Task 11: implement sandbox piece 11
 - [x] Task 12: implement sandbox piece 12
 - [x] Task 13: implement sandbox piece 13
-- [ ] Task 14: implement sandbox piece 14
+- [x] Task 14: implement sandbox piece 14
 - [ ] Task 15: implement sandbox piece 15
 - [ ] Task 16: implement sandbox piece 16
 - [ ] Task 17: implement sandbox piece 17
