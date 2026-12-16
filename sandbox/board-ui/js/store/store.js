@@ -1,0 +1,1 @@
+export function createStore(init,reducer){let s=init;const L=new Set();return{getState:()=>s,dispatch(a){s=reducer(s,a);for(const l of L)l(s,a);return s;},subscribe(l){L.add(l);return()=>L.delete(l);}};}
