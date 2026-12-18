@@ -81,4 +81,4 @@
 - [x] Task 79: implement sandbox piece 79
 - [x] Task 80: implement sandbox piece 80
 - [x] Task 81: implement sandbox piece 81
-- [ ] Task 82: implement sandbox piece 82
+- [x] Task 82: implement sandbox piece 82
