@@ -1,7 +1,7 @@
 # Delivery checklist
 
 - [x] Task 1: implement sandbox piece 1
-- [ ] Task 2: implement sandbox piece 2
+- [x] Task 2: implement sandbox piece 2
 - [ ] Task 3: implement sandbox piece 3
 - [ ] Task 4: implement sandbox piece 4
 - [ ] Task 5: implement sandbox piece 5
