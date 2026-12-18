@@ -40,8 +40,8 @@
 - [x] Task 38: implement sandbox piece 38
 - [x] Task 39: implement sandbox piece 39
 - [x] Task 40: implement sandbox piece 40
-- [ ] Task 41: implement sandbox piece 41
-- [ ] Task 42: implement sandbox piece 42
+- [x] Task 41: implement sandbox piece 41
+- [x] Task 42: implement sandbox piece 42
 - [ ] Task 43: implement sandbox piece 43
 - [ ] Task 44: implement sandbox piece 44
 - [ ] Task 45: implement sandbox piece 45
