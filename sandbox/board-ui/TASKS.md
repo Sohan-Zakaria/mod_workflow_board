@@ -63,7 +63,7 @@
 - [x] Task 61: implement sandbox piece 61
 - [x] Task 62: implement sandbox piece 62
 - [x] Task 63: implement sandbox piece 63
-- [ ] Task 64: implement sandbox piece 64
+- [x] Task 64: implement sandbox piece 64
 - [ ] Task 65: implement sandbox piece 65
 - [ ] Task 66: implement sandbox piece 66
 - [ ] Task 67: implement sandbox piece 67
