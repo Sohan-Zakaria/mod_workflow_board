@@ -55,7 +55,7 @@
 - [x] Task 53: implement sandbox piece 53
 - [x] Task 54: implement sandbox piece 54
 - [x] Task 55: implement sandbox piece 55
-- [ ] Task 56: implement sandbox piece 56
+- [x] Task 56: implement sandbox piece 56
 - [ ] Task 57: implement sandbox piece 57
 - [ ] Task 58: implement sandbox piece 58
 - [ ] Task 59: implement sandbox piece 59
