@@ -35,7 +35,7 @@
 - [x] Cover card move reducer
 - [x] Add optimistic transition
 - [x] Roll back failed transitions
-- [ ] Cover rollback path
+- [x] Cover rollback path
 - [ ] Persist filter state
 - [ ] Cover filter persistence
 - [ ] Add card selection action
