@@ -5,7 +5,7 @@
 - [x] Document feature scope
 - [x] Add id factory
 - [x] Cover id uniqueness
-- [ ] Add UTC date helpers
+- [x] Add UTC date helpers
 - [ ] Cover day keys and deltas
 - [ ] Add grouping helpers
 - [ ] Cover groupBy and sumBy
