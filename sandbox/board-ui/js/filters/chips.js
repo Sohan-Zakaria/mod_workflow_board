@@ -1,0 +1,1 @@
+export function activeChips(f={}){const c=[];if(f.status)c.push({key:'status',label:`Status: ${f.status}`});if(f.assignee)c.push({key:'assignee',label:`Assignee: ${f.assignee}`});for(const l of f.labels??[])c.push({key:`label:${l}`,label:l});if(f.term)c.push({key:'term',label:`Search: ${f.term}`});return c;}
