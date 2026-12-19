@@ -22,7 +22,7 @@
 - [x] Cover status predicate
 - [x] Cover people predicates
 - [x] Add accent-insensitive search
-- [ ] Cover multi-word search
+- [x] Cover multi-word search
 - [ ] Compose toolbar query
 - [ ] Cover query composition
 - [ ] Document filter grammar
