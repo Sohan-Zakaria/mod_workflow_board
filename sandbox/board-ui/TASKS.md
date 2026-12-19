@@ -6,7 +6,7 @@
 - [x] Add id factory
 - [x] Cover id uniqueness
 - [x] Add UTC date helpers
-- [ ] Cover day keys and deltas
+- [x] Cover day keys and deltas
 - [ ] Add grouping helpers
 - [ ] Cover groupBy and sumBy
 - [ ] Add HTML escaping helpers
