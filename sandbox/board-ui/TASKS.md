@@ -49,7 +49,7 @@
 - [x] Guard against XSS in cards
 - [x] Add empty state
 - [x] Add column component
-- [ ] Cover empty column state
+- [x] Cover empty column state
 - [ ] Reuse badge in column header
 - [ ] Add board composer
 - [ ] Cover board composition
