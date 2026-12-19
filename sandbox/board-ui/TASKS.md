@@ -8,7 +8,7 @@
 - [x] Add UTC date helpers
 - [x] Cover day keys and deltas
 - [x] Add grouping helpers
-- [ ] Cover groupBy and sumBy
+- [x] Cover groupBy and sumBy
 - [ ] Add HTML escaping helpers
 - [ ] Cover escaping and class names
 - [ ] Normalise id prefixes
