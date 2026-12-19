@@ -74,7 +74,7 @@
 - [x] Add percentile helper
 - [x] Cover percentile helper
 - [x] Document metric definitions
-- [ ] Add demo seed data
+- [x] Add demo seed data
 - [ ] Add keyboard shortcuts
 - [ ] Cover shortcut resolution
 - [ ] Wire board bootstrap
