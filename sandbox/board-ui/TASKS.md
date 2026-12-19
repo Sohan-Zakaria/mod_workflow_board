@@ -14,7 +14,7 @@
 - [x] Normalise id prefixes
 - [x] Document utility contracts
 - [x] Add debounce helper
-- [ ] Cover debounce cancellation
+- [x] Cover debounce cancellation
 - [ ] Add status predicate
 - [ ] Add assignee predicate
 - [ ] Add label predicate
