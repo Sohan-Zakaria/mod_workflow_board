@@ -51,7 +51,7 @@
 - [x] Add column component
 - [x] Cover empty column state
 - [x] Reuse badge in column header
-- [ ] Add board composer
+- [x] Add board composer
 - [ ] Cover board composition
 - [ ] Add toolbar component
 - [ ] Cover toolbar controls
