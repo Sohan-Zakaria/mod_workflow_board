@@ -38,7 +38,7 @@
 - [x] Cover rollback path
 - [x] Persist filter state
 - [x] Cover filter persistence
-- [ ] Add card selection action
+- [x] Add card selection action
 - [ ] Cover card selection
 - [ ] Document state shape
 - [ ] Add element factory
