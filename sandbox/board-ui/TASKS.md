@@ -30,7 +30,7 @@
 - [x] Cover active filter chips
 - [x] Add observable store
 - [x] Cover subscribe and unsubscribe
-- [ ] Add action type constants
+- [x] Add action type constants
 - [ ] Add board reducer
 - [ ] Cover card move reducer
 - [ ] Add optimistic transition
