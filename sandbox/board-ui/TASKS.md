@@ -53,7 +53,7 @@
 - [x] Reuse badge in column header
 - [x] Add board composer
 - [x] Cover board composition
-- [ ] Add toolbar component
+- [x] Add toolbar component
 - [ ] Cover toolbar controls
 - [ ] Add filter chip renderer
 - [ ] Cover filter chips
