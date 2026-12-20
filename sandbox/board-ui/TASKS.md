@@ -81,4 +81,4 @@
 - [x] Add demo HTML shell
 - [x] Split bootstrap from mount
 - [x] Add local run guide
-- [ ] Add changelog entry
+- [x] Add changelog entry
