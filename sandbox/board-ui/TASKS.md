@@ -47,7 +47,7 @@
 - [x] Cover card markup
 - [x] Escape card titles
 - [x] Guard against XSS in cards
-- [ ] Add empty state
+- [x] Add empty state
 - [ ] Add column component
 - [ ] Cover empty column state
 - [ ] Reuse badge in column header
