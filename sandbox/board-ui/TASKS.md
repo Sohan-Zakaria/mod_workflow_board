@@ -29,7 +29,7 @@
 - [x] Derive active filter chips
 - [x] Cover active filter chips
 - [x] Add observable store
-- [ ] Cover subscribe and unsubscribe
+- [x] Cover subscribe and unsubscribe
 - [ ] Add action type constants
 - [ ] Add board reducer
 - [ ] Cover card move reducer
