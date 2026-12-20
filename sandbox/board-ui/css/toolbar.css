@@ -1,3 +1,0 @@
-.wb-toolbar{display:flex;flex-wrap:wrap;gap:var(--wb-space-2);margin-bottom:var(--wb-space-4);}
-.wb-toolbar input,.wb-toolbar select{border:1px solid var(--wb-border);border-radius:var(--wb-radius);padding:var(--wb-space-2) var(--wb-space-3);}
-@media(max-width:720px){.wb-board{grid-template-columns:1fr;}}
