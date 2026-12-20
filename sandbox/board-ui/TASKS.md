@@ -16,7 +16,7 @@
 - [x] Add debounce helper
 - [x] Cover debounce cancellation
 - [x] Add status predicate
-- [ ] Add assignee predicate
+- [x] Add assignee predicate
 - [ ] Add label predicate
 - [ ] Add predicate combiner
 - [ ] Cover status predicate
