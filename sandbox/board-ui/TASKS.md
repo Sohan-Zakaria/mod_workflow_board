@@ -27,7 +27,7 @@
 - [x] Cover query composition
 - [x] Document filter grammar
 - [x] Derive active filter chips
-- [ ] Cover active filter chips
+- [x] Cover active filter chips
 - [ ] Add observable store
 - [ ] Cover subscribe and unsubscribe
 - [ ] Add action type constants
