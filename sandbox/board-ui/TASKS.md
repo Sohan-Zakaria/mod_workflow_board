@@ -66,7 +66,7 @@
 - [x] Add weekly throughput
 - [x] Cover throughput buckets
 - [x] Add WIP ageing
-- [ ] Cover WIP ageing
+- [x] Cover WIP ageing
 - [ ] Add summary aggregator
 - [ ] Cover summary aggregation
 - [ ] Memoise summary selector
