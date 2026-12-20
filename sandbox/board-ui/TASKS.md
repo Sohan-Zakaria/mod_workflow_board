@@ -11,7 +11,7 @@
 - [x] Cover groupBy and sumBy
 - [x] Add HTML escaping helpers
 - [x] Cover escaping and class names
-- [ ] Normalise id prefixes
+- [x] Normalise id prefixes
 - [ ] Document utility contracts
 - [ ] Add debounce helper
 - [ ] Cover debounce cancellation
