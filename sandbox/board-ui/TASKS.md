@@ -3,7 +3,7 @@
 - [x] Scaffold board-ui workspace
 - [x] Add package metadata and test script
 - [x] Document feature scope
-- [ ] Add id factory
+- [x] Add id factory
 - [ ] Cover id uniqueness
 - [ ] Add UTC date helpers
 - [ ] Cover day keys and deltas
