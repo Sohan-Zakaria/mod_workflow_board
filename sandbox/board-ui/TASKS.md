@@ -10,7 +10,7 @@
 - [x] Add grouping helpers
 - [x] Cover groupBy and sumBy
 - [x] Add HTML escaping helpers
-- [ ] Cover escaping and class names
+- [x] Cover escaping and class names
 - [ ] Normalise id prefixes
 - [ ] Document utility contracts
 - [ ] Add debounce helper
