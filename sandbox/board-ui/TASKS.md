@@ -28,7 +28,7 @@
 - [x] Document filter grammar
 - [x] Derive active filter chips
 - [x] Cover active filter chips
-- [ ] Add observable store
+- [x] Add observable store
 - [ ] Cover subscribe and unsubscribe
 - [ ] Add action type constants
 - [ ] Add board reducer
