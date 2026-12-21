@@ -76,7 +76,7 @@
 - [x] Document metric definitions
 - [x] Add demo seed data
 - [x] Add keyboard shortcuts
-- [ ] Cover shortcut resolution
+- [x] Cover shortcut resolution
 - [ ] Wire board bootstrap
 - [ ] Add demo HTML shell
 - [ ] Split bootstrap from mount
