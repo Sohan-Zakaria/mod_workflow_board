@@ -7,7 +7,7 @@
 - [x] Cover id uniqueness
 - [x] Add UTC date helpers
 - [x] Cover day keys and deltas
-- [ ] Add grouping helpers
+- [x] Add grouping helpers
 - [ ] Cover groupBy and sumBy
 - [ ] Add HTML escaping helpers
 - [ ] Cover escaping and class names
