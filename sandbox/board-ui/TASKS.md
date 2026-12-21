@@ -54,7 +54,7 @@
 - [x] Add board composer
 - [x] Cover board composition
 - [x] Add toolbar component
-- [ ] Cover toolbar controls
+- [x] Cover toolbar controls
 - [ ] Add filter chip renderer
 - [ ] Cover filter chips
 - [ ] Add design tokens
