@@ -13,7 +13,7 @@
 - [x] Cover escaping and class names
 - [x] Normalise id prefixes
 - [x] Document utility contracts
-- [ ] Add debounce helper
+- [x] Add debounce helper
 - [ ] Cover debounce cancellation
 - [ ] Add status predicate
 - [ ] Add assignee predicate
