@@ -45,7 +45,7 @@
 - [x] Add status badge
 - [x] Add card component
 - [x] Cover card markup
-- [ ] Escape card titles
+- [x] Escape card titles
 - [ ] Guard against XSS in cards
 - [ ] Add empty state
 - [ ] Add column component
