@@ -71,7 +71,7 @@
 - [x] Cover summary aggregation
 - [x] Memoise summary selector
 - [x] Cover memo invalidation
-- [ ] Add percentile helper
+- [x] Add percentile helper
 - [ ] Cover percentile helper
 - [ ] Document metric definitions
 - [ ] Add demo seed data
