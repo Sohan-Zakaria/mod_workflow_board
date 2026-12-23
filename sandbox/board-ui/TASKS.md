@@ -39,7 +39,7 @@
 - [x] Persist filter state
 - [x] Cover filter persistence
 - [x] Add card selection action
-- [ ] Cover card selection
+- [x] Cover card selection
 - [ ] Document state shape
 - [ ] Add element factory
 - [ ] Add status badge
