@@ -70,7 +70,7 @@
 - [x] Add summary aggregator
 - [x] Cover summary aggregation
 - [x] Memoise summary selector
-- [ ] Cover memo invalidation
+- [x] Cover memo invalidation
 - [ ] Add percentile helper
 - [ ] Cover percentile helper
 - [ ] Document metric definitions
