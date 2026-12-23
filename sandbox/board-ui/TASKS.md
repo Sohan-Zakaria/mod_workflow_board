@@ -12,7 +12,7 @@
 - [x] Add HTML escaping helpers
 - [x] Cover escaping and class names
 - [x] Normalise id prefixes
-- [ ] Document utility contracts
+- [x] Document utility contracts
 - [ ] Add debounce helper
 - [ ] Cover debounce cancellation
 - [ ] Add status predicate
