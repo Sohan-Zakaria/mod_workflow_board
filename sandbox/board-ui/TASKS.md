@@ -73,7 +73,7 @@
 - [x] Cover memo invalidation
 - [x] Add percentile helper
 - [x] Cover percentile helper
-- [ ] Document metric definitions
+- [x] Document metric definitions
 - [ ] Add demo seed data
 - [ ] Add keyboard shortcuts
 - [ ] Cover shortcut resolution
