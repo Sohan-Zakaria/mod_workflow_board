@@ -52,7 +52,7 @@
 - [x] Cover empty column state
 - [x] Reuse badge in column header
 - [x] Add board composer
-- [ ] Cover board composition
+- [x] Cover board composition
 - [ ] Add toolbar component
 - [ ] Cover toolbar controls
 - [ ] Add filter chip renderer
