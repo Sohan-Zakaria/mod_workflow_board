@@ -59,7 +59,7 @@
 - [x] Cover filter chips
 - [x] Add design tokens
 - [x] Add board layout styles
-- [ ] Add toolbar styling
+- [x] Add toolbar styling
 - [ ] Add cycle time calculator
 - [ ] Cover median cycle time
 - [ ] Ignore negative cycle times
