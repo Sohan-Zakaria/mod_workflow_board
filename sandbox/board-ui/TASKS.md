@@ -72,7 +72,7 @@
 - [x] Memoise summary selector
 - [x] Cover memo invalidation
 - [x] Add percentile helper
-- [ ] Cover percentile helper
+- [x] Cover percentile helper
 - [ ] Document metric definitions
 - [ ] Add demo seed data
 - [ ] Add keyboard shortcuts
