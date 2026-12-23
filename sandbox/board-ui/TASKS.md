@@ -69,7 +69,7 @@
 - [x] Cover WIP ageing
 - [x] Add summary aggregator
 - [x] Cover summary aggregation
-- [ ] Memoise summary selector
+- [x] Memoise summary selector
 - [ ] Cover memo invalidation
 - [ ] Add percentile helper
 - [ ] Cover percentile helper
