@@ -34,7 +34,7 @@
 - [x] Add board reducer
 - [x] Cover card move reducer
 - [x] Add optimistic transition
-- [ ] Roll back failed transitions
+- [x] Roll back failed transitions
 - [ ] Cover rollback path
 - [ ] Persist filter state
 - [ ] Cover filter persistence
