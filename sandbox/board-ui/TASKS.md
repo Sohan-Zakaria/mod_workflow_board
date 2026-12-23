@@ -46,7 +46,7 @@
 - [x] Add card component
 - [x] Cover card markup
 - [x] Escape card titles
-- [ ] Guard against XSS in cards
+- [x] Guard against XSS in cards
 - [ ] Add empty state
 - [ ] Add column component
 - [ ] Cover empty column state
