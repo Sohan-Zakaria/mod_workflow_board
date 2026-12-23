@@ -1,1 +1,0 @@
-export function resolveShortcut(e){const t=e.target?.tagName?.toLowerCase();if(['input','textarea','select'].includes(t))return null;if(e.key==='/')return{type:'focus-search'};if(e.key==='Escape')return{type:'clear-filters'};if(e.key.toLowerCase()==='n'&&!e.metaKey&&!e.ctrlKey)return{type:'new-card'};return null;}
