@@ -9,7 +9,7 @@
 - [x] Cover day keys and deltas
 - [x] Add grouping helpers
 - [x] Cover groupBy and sumBy
-- [ ] Add HTML escaping helpers
+- [x] Add HTML escaping helpers
 - [ ] Cover escaping and class names
 - [ ] Normalise id prefixes
 - [ ] Document utility contracts
