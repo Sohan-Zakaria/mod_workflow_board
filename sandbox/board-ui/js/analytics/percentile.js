@@ -1,0 +1,1 @@
+export function percentile(values,p){const n=values.filter(Number.isFinite).sort((a,b)=>a-b);if(!n.length)return 0;const c=Math.min(100,Math.max(0,p));const i=Math.ceil((c/100)*n.length)-1;return n[Math.max(0,i)];}
