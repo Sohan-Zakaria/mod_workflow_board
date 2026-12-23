@@ -77,7 +77,7 @@
 - [x] Add demo seed data
 - [x] Add keyboard shortcuts
 - [x] Cover shortcut resolution
-- [ ] Wire board bootstrap
+- [x] Wire board bootstrap
 - [ ] Add demo HTML shell
 - [ ] Split bootstrap from mount
 - [ ] Add local run guide
