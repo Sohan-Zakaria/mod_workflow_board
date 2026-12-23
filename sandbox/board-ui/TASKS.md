@@ -15,7 +15,7 @@
 - [x] Document utility contracts
 - [x] Add debounce helper
 - [x] Cover debounce cancellation
-- [ ] Add status predicate
+- [x] Add status predicate
 - [ ] Add assignee predicate
 - [ ] Add label predicate
 - [ ] Add predicate combiner
