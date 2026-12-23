@@ -61,7 +61,7 @@
 - [x] Add board layout styles
 - [x] Add toolbar styling
 - [x] Add cycle time calculator
-- [ ] Cover median cycle time
+- [x] Cover median cycle time
 - [ ] Ignore negative cycle times
 - [ ] Add weekly throughput
 - [ ] Cover throughput buckets
