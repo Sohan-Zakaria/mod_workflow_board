@@ -40,8 +40,8 @@
 - [x] Cover filter persistence
 - [x] Add card selection action
 - [x] Cover card selection
-- [ ] Document state shape
-- [ ] Add element factory
+- [x] Document state shape
+- [x] Add element factory
 - [ ] Add status badge
 - [ ] Add card component
 - [ ] Cover card markup
