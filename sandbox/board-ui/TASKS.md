@@ -80,5 +80,5 @@
 - [x] Wire board bootstrap
 - [x] Add demo HTML shell
 - [x] Split bootstrap from mount
-- [ ] Add local run guide
+- [x] Add local run guide
 - [ ] Add changelog entry
