@@ -60,7 +60,7 @@
 - [x] Add design tokens
 - [x] Add board layout styles
 - [x] Add toolbar styling
-- [ ] Add cycle time calculator
+- [x] Add cycle time calculator
 - [ ] Cover median cycle time
 - [ ] Ignore negative cycle times
 - [ ] Add weekly throughput
