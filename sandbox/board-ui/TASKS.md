@@ -79,6 +79,6 @@
 - [x] Cover shortcut resolution
 - [x] Wire board bootstrap
 - [x] Add demo HTML shell
-- [ ] Split bootstrap from mount
+- [x] Split bootstrap from mount
 - [ ] Add local run guide
 - [ ] Add changelog entry
