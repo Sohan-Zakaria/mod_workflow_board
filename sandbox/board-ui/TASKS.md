@@ -20,7 +20,7 @@
 - [x] Add label predicate
 - [x] Add predicate combiner
 - [x] Cover status predicate
-- [ ] Cover people predicates
+- [x] Cover people predicates
 - [ ] Add accent-insensitive search
 - [ ] Cover multi-word search
 - [ ] Compose toolbar query
