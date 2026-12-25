@@ -44,7 +44,7 @@
 - [x] Add element factory
 - [x] Add status badge
 - [x] Add card component
-- [ ] Cover card markup
+- [x] Cover card markup
 - [ ] Escape card titles
 - [ ] Guard against XSS in cards
 - [ ] Add empty state
