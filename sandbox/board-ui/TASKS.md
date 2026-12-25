@@ -23,7 +23,7 @@
 - [x] Cover people predicates
 - [x] Add accent-insensitive search
 - [x] Cover multi-word search
-- [ ] Compose toolbar query
+- [x] Compose toolbar query
 - [ ] Cover query composition
 - [ ] Document filter grammar
 - [ ] Derive active filter chips
