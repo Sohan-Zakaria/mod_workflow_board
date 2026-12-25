@@ -32,7 +32,7 @@
 - [x] Cover subscribe and unsubscribe
 - [x] Add action type constants
 - [x] Add board reducer
-- [ ] Cover card move reducer
+- [x] Cover card move reducer
 - [ ] Add optimistic transition
 - [ ] Roll back failed transitions
 - [ ] Cover rollback path
