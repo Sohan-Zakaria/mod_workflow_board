@@ -1,7 +1,7 @@
 # Delivery checklist
 
 - [x] Scaffold board-ui workspace
-- [ ] Add package metadata and test script
+- [x] Add package metadata and test script
 - [ ] Document feature scope
 - [ ] Add id factory
 - [ ] Cover id uniqueness
