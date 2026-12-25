@@ -58,7 +58,7 @@
 - [x] Add filter chip renderer
 - [x] Cover filter chips
 - [x] Add design tokens
-- [ ] Add board layout styles
+- [x] Add board layout styles
 - [ ] Add toolbar styling
 - [ ] Add cycle time calculator
 - [ ] Cover median cycle time
