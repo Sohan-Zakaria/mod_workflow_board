@@ -33,7 +33,7 @@
 - [x] Add action type constants
 - [x] Add board reducer
 - [x] Cover card move reducer
-- [ ] Add optimistic transition
+- [x] Add optimistic transition
 - [ ] Roll back failed transitions
 - [ ] Cover rollback path
 - [ ] Persist filter state
