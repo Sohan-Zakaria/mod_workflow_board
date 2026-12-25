@@ -64,7 +64,7 @@
 - [x] Cover median cycle time
 - [x] Ignore negative cycle times
 - [x] Add weekly throughput
-- [ ] Cover throughput buckets
+- [x] Cover throughput buckets
 - [ ] Add WIP ageing
 - [ ] Cover WIP ageing
 - [ ] Add summary aggregator
