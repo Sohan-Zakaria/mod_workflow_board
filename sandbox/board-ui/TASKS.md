@@ -37,7 +37,7 @@
 - [x] Roll back failed transitions
 - [x] Cover rollback path
 - [x] Persist filter state
-- [ ] Cover filter persistence
+- [x] Cover filter persistence
 - [ ] Add card selection action
 - [ ] Cover card selection
 - [ ] Document state shape
