@@ -25,7 +25,7 @@
 - [x] Cover multi-word search
 - [x] Compose toolbar query
 - [x] Cover query composition
-- [ ] Document filter grammar
+- [x] Document filter grammar
 - [ ] Derive active filter chips
 - [ ] Cover active filter chips
 - [ ] Add observable store
