@@ -67,7 +67,7 @@
 - [x] Cover throughput buckets
 - [x] Add WIP ageing
 - [x] Cover WIP ageing
-- [ ] Add summary aggregator
+- [x] Add summary aggregator
 - [ ] Cover summary aggregation
 - [ ] Memoise summary selector
 - [ ] Cover memo invalidation
