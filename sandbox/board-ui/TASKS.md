@@ -24,7 +24,7 @@
 - [x] Add accent-insensitive search
 - [x] Cover multi-word search
 - [x] Compose toolbar query
-- [ ] Cover query composition
+- [x] Cover query composition
 - [ ] Document filter grammar
 - [ ] Derive active filter chips
 - [ ] Cover active filter chips
